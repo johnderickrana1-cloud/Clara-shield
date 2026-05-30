@@ -1,0 +1,6 @@
+{
+  "name": "Clara-Shield Security Center",
+  "description": "An interactive desktop security emulator for real-time USB monitoring, behavioral heuristics malware scanning, threat quarantine, shortcut virus recovery, and automated signature-based removable drive immunization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
